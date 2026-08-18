@@ -4,7 +4,7 @@ This page has a README and contact info
 
 קול היום — Kol Hayom
 
-עברית
+
 קול היום היא אפליקציה מתקדמת, מהירה ומעוצבת המרכזת את כל מה שיהודי צריך ביום-יום במקום אחד: זמני היום בהלכה, סידור ותפילות, ספרייה תורנית עשירה ומקיפה, ותוכניות מעקב אישיות ללימוד תורה.
 
 🌟 תכונות מרכזיות
@@ -28,7 +28,8 @@ This page has a README and contact info
 
 מעקב יומי אחר קצב הלימוד וההתקדמות.
 
-English
+
+
 Kol Hayom is a modern, fast, and beautifully designed mobile application that brings together all essential daily Jewish tools, Tefillot, a comprehensive Torah library, and interactive study goals into a single seamless experience.
 
 🌟 Key Features
